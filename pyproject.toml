@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.27"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -30,9 +30,9 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-yaml = ["pyyaml>=6"]
+yaml = ["pyyaml>=6.0.4"]
 dev = [
-    "pytest>=8",
+    "pytest>=9.2.0",
     # The version the Sigrix platform formats the copied rules with
     # (CONTRIBUTING.md § Rules); Dependabot moves it, on a pull request of its own.
     "ruff==0.17.6",
@@ -40,7 +40,7 @@ dev = [
     # its own release into a red build on a commit that changed nothing.
     "mypy==2.4.1",
     # The stubs for the PyYAML the rules import when a YAML document is read.
-    "types-PyYAML>=6.0",
+    "types-PyYAML>=6.0.12.20261122",
 ]
 
 [project.scripts]
